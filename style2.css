@@ -1,0 +1,165 @@
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    
+}
+#circle{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    background-color: pink;
+    border-radius: 50%;
+    gap: 50px;
+    position: relative;
+    border: 2px solid black;
+}
+.eye{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+     position: absolute;
+     border-radius: 50%;
+    margin-top: 87px;
+    margin-left: 48px;
+    position: relative;
+} 
+ #in1{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    position: absolute;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: 13px;
+
+}
+#in2{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+     position: absolute; 
+    border-radius: 50%;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: 7px;
+} 
+.nose {
+  width: 100px;
+  height: 50px;
+  background-color: deeppink;
+  border-radius: 25px;
+  position: relative;
+  top: 190px;
+  right: 205px;
+  /* margin: 30px auto; */
+  display: flex;
+  /* justify-content: space-around; */
+  /* align-items: center; */
+  border: 2px solid black;
+}
+
+#n {
+  width: 30px;
+  height: 30px;
+  background-color: black;
+  border-radius: 50%;
+  position: relative;
+  top: 12px;
+  left: 14px;
+}
+
+#n1 {
+  width: 30px;
+  height: 30px;
+  background-color: black;
+  border-radius: 50%;
+  position: relative;
+  top: 12px;
+  left: 21px;
+}
+.ears{
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+#ear1{
+    width: 100px;
+    height: 160px;
+    background-color: deeppink;
+    border: 2px solid black;
+    border-radius: 50% 50% 50% 50%;
+    position:absolute;
+    right: 10px;
+    bottom: 160px;
+    /* top: 10px; */
+}
+#ear2{
+    width: 100px;
+    height: 160px;
+    background-color: deeppink;
+    border: 2px solid black;
+    border-radius: 50% 50% 50% 50%;
+    position:absolute;
+    left: 10px;
+    bottom: 160px;
+    z-index: -1;
+
+}
+#inside{
+    width: 90px;
+    height: 100px;
+    background-color: rgb(214, 165, 173);
+    border: 2px solid black;
+    border-radius: 50% 50% 50% 50%;
+    position:absolute;  
+    right: 10px;
+    top: 21px;
+    /* left: 1px; */
+    /* bottom: 100px; */
+  
+}
+#inside1{
+    width: 90px;
+    height: 100px;
+    background-color: rgb(214, 165, 173);
+    border: 2px solid black;
+    border-radius: 50% 50% 50% 50%;
+    position:absolute;  
+    right: 180px;
+    top: 21px;
+    /* z-index: 1; */
+
+}
+/* #circle:hover .eye {
+    width: 50px;
+  height: 1px;   
+  margin-top: 83px;
+  border-radius: 10px;
+  /* bottom: 2px; */
+  /* top: 25px; */
+  /* background: white; */
+
+/* } */ 
+/* #circle :hover .eye,
+#circle :hover #in2{
+        width: 10px;
+    height:1px;
+    background-color: black;
+     position: absolute;
+     border-radius: 50%;
+    margin-top: 1px;
+    margin-left: 11px;
+    position: relative; 
+} */
+
+
+    /* width: 50px;
+    height: 50px;
+    background-color: white;
+     position: absolute;
+     border-radius: 50%;
+    margin-top: 87px;
+    margin-left: 48px;
+    position: relative; */
